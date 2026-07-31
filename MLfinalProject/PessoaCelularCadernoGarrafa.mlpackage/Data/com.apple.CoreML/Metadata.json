@@ -1,0 +1,11 @@
+{
+  "MLModelVersionStringKey" : "1.0",
+  "MLModelDescriptionKey" : "ML model for detect objetcs in live",
+  "MLModelCreatorDefinedKey" : {
+    "com.github.apple.coremltools.version" : "7.2",
+    "com.github.apple.coremltools.source" : "torch==2.8.0",
+    "com.github.apple.coremltools.source_dialect" : "TorchScript"
+  },
+  "MLModelAuthorKey" : "rhuan carlos",
+  "MLModelLicenseKey" : "--"
+}

@@ -1,0 +1,6 @@
+torch
+torchvision
+tqdm
+coremltools==7.2
+numpy<2
+pillow

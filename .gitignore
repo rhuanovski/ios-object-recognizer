@@ -1,0 +1,13 @@
+.DS_Store
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.xcscmblueprint
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+training/dataset/
+training/outputs/
